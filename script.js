@@ -1,5 +1,5 @@
 function showMessage() {
-  alert("GOOD BOY🐶!!!\nJust click OK my nigg@!🖕🏻");
+  alert("GOOD BOY🐶!!!\nJust click OK or Close my nigg@!🖕🏻");
   alert("Who's A GOOD BOY!🫦\nYes You Are🫵🏻!!!\nLast one just click it man!")
 }
 
